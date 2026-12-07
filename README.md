@@ -103,7 +103,7 @@ I enjoy taking systems end to end: shaping the architecture, building the applic
 | **AI & agent frameworks** | LangChain Core, LangGraph, FastMCP, MCP, LiteLLM, Instructor, OpenAI SDK, Mem0 |
 | **ML & inference** | PyTorch, MobileNetV2, ONNX Runtime, torchvision, scikit-learn, PEFT, Optuna, NumPy, Pandas |
 | **Databases, search & storage** | PostgreSQL, pgvector, MongoDB/Beanie, Redis/Upstash, Qdrant, FastEmbed, FlashRank, Kafka, Avro, Schema Registry, S3-compatible storage |
-| **Workflow & event processing** | Apache Kafka, background workers, webhooks, Prefect flows, DVC pipelines |
+| **Workflow, messaging & orchestration** | Apache Kafka, Celery, RabbitMQ, Apache Airflow, Prefect, background workers, webhooks, DVC pipelines |
 | **MLOps & observability** | MLflow, DVC, DagsHub, Prefect, OpenTelemetry, OTLP Collector, New Relic, Grafana |
 | **Cloud & delivery** | Docker, Docker Compose, GitHub Actions, Vercel, Render, AWS SDK (Boto3), S3-compatible object storage, Pixi, uv |
 | **Testing, security & tooling** | Pytest, Vitest, Playwright, MSW, Testcontainers, Hypothesis, Locust, Ruff, mypy, Bandit, pip-audit, Git, GitHub |
