@@ -49,7 +49,7 @@ I enjoy taking systems end to end: shaping the architecture, building the applic
       <h3 align="center">🔗 LinkForge</h3>
       <p align="center"><b>Enterprise URL Shortening Platform</b></p>
       <p>Multi-tenant workspaces, link analytics, QR codes, webhooks, API keys, team collaboration and event-driven processing.</p>
-      <p><b>Built with</b><br>Next.js · React · TypeScript · FastAPI · PostgreSQL · MongoDB · Redis · Kafka · OpenTelemetry · Docker</p>
+      <p><b>Built with</b><br>Next.js · React · TypeScript · FastAPI · SQLAlchemy · Alembic · PostgreSQL · MongoDB · Redis/Upstash · Kafka · Avro Schema Registry · OpenTelemetry</p>
       <p align="center">
         <a href="https://url-shortner-peay.vercel.app"><img src="https://img.shields.io/badge/OPEN%20LIVE%20DEMO-00BFA6?style=for-the-badge&logo=vercel&logoColor=white" alt="LinkForge live demo"></a>
         <br><br>
@@ -61,7 +61,7 @@ I enjoy taking systems end to end: shaping the architecture, building the applic
       <h3 align="center">🧠 Nexus AI Assistant</h3>
       <p align="center"><b>Full-Stack AI Copilot</b></p>
       <p>LangGraph orchestration, hybrid RAG, human-approved tool execution, planning, memory, MCP integration, file artifacts and operational observability.</p>
-      <p><b>Built with</b><br>FastAPI · LangGraph · Next.js · PostgreSQL/pgvector · Qdrant · Redis · Celery · MCP · Docker</p>
+      <p><b>Built with</b><br>FastAPI · SQLModel · LangGraph · LangChain · FastMCP · LiteLLM · Instructor · PostgreSQL/pgvector · Qdrant · FastEmbed · FlashRank · Mem0 · Redis · Docker</p>
       <p align="center">
         <a href="https://nexus-ai-assistant-azure.vercel.app"><img src="https://img.shields.io/badge/OPEN%20LIVE%20DEMO-00BFA6?style=for-the-badge&logo=vercel&logoColor=white" alt="Nexus live demo"></a>
         <br><br>
@@ -73,7 +73,7 @@ I enjoy taking systems end to end: shaping the architecture, building the applic
       <h3 align="center">🏛️ CivicPulse</h3>
       <p align="center"><b>AI-Powered Civic Issue Monitoring</b></p>
       <p>Computer vision for civic issue classification, agentic triage and routing, drift monitoring, SLA tracking and an operations dashboard for Vadodara.</p>
-      <p><b>Built with</b><br>FastAPI · Next.js · PyTorch · MobileNetV2 · LangGraph · PostgreSQL · MongoDB · Redis · Prefect · DVC</p>
+      <p><b>Built with</b><br>FastAPI · Next.js · PyTorch · MobileNetV2 · ONNX Runtime · LangGraph · scikit-learn · PEFT · Optuna · MLflow · DVC · Prefect · PostgreSQL · MongoDB · Redis</p>
       <p align="center">
         <a href="https://civicpulse-civic-ai8.vercel.app"><img src="https://img.shields.io/badge/OPEN%20LIVE%20DEMO-00BFA6?style=for-the-badge&logo=vercel&logoColor=white" alt="CivicPulse live demo"></a>
         <br><br>
@@ -98,15 +98,15 @@ I enjoy taking systems end to end: shaping the architecture, building the applic
 
 | Domain | Tools & technologies |
 |---|---|
-| **Frontend** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS |
-| **Backend** | Python, FastAPI, Django, Flask, Node.js, Express, Java, Spring |
-| **AI & agents** | LangChain, LangGraph, Hugging Face, MCP, A2A, FastMCP |
-| **ML & data science** | PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas |
-| **Databases & search** | PostgreSQL, pgvector, MongoDB, Redis, MySQL, SQLite, Qdrant |
-| **Messaging & orchestration** | Kafka, RabbitMQ, Celery, Prefect, Apache Airflow |
-| **MLOps & observability** | MLflow, DVC, OpenTelemetry, New Relic, Grafana, Evidently |
-| **Cloud & delivery** | Docker, GitHub Actions, AWS, Vercel, Render, Nginx |
-| **Testing & developer tools** | Pytest, Vitest, Playwright, Postman, Git, GitHub, uv, Pixi |
+| **Frontend** | React 19, Next.js App Router, TypeScript, Tailwind CSS v4, shadcn/ui, Radix UI, TanStack Query, React Hook Form, Zod, Recharts, Leaflet, Motion |
+| **Backend** | Python, FastAPI, SQLAlchemy 2, SQLModel, Pydantic v2, Alembic, Uvicorn, async APIs, Next.js API/BFF routes |
+| **AI & agent frameworks** | LangChain Core, LangGraph, FastMCP, MCP, LiteLLM, Instructor, OpenAI SDK, Mem0 |
+| **ML & inference** | PyTorch, MobileNetV2, ONNX Runtime, torchvision, scikit-learn, PEFT, Optuna, NumPy, Pandas |
+| **Databases, search & storage** | PostgreSQL, pgvector, MongoDB/Beanie, Redis/Upstash, Qdrant, FastEmbed, FlashRank, Kafka, Avro, Schema Registry, S3-compatible storage |
+| **Workflow & event processing** | Apache Kafka, background workers, webhooks, Prefect flows, DVC pipelines |
+| **MLOps & observability** | MLflow, DVC, DagsHub, Prefect, OpenTelemetry, OTLP Collector, New Relic, Grafana |
+| **Cloud & delivery** | Docker, Docker Compose, GitHub Actions, Vercel, Render, AWS SDK (Boto3), S3-compatible object storage, Pixi, uv |
+| **Testing, security & tooling** | Pytest, Vitest, Playwright, MSW, Testcontainers, Hypothesis, Locust, Ruff, mypy, Bandit, pip-audit, Git, GitHub |
 
 ---
 
