@@ -136,24 +136,46 @@ I enjoy taking systems end to end: shaping the architecture, building the applic
 
 ## What I'm Exploring
 
+<p align="center"><b>AI & Intelligent Systems</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/AGENTIC%20AI-6C63FF?style=for-the-badge" alt="Agentic AI">
   <img src="https://img.shields.io/badge/ADVANCED%20RAG-6C63FF?style=for-the-badge" alt="Advanced RAG">
   <img src="https://img.shields.io/badge/MCP%20%2F%20A2A-6C63FF?style=for-the-badge" alt="MCP and A2A">
-  <img src="https://img.shields.io/badge/DISTRIBUTED%20SYSTEMS-6C63FF?style=for-the-badge" alt="Distributed systems">
-  <img src="https://img.shields.io/badge/MLOPS-6C63FF?style=for-the-badge" alt="MLOps">
+  <img src="https://img.shields.io/badge/LLM%20FINE--TUNING-6C63FF?style=for-the-badge" alt="LLM fine-tuning">
+  <img src="https://img.shields.io/badge/LLM%20EVALUATION-6C63FF?style=for-the-badge" alt="LLM evaluation">
+  <img src="https://img.shields.io/badge/MODEL%20SERVING-6C63FF?style=for-the-badge" alt="Model serving">
 </p>
 
+<p align="center"><b>Frontend Engineering</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/LLM%20FINE--TUNING-00A6A6?style=for-the-badge" alt="LLM fine-tuning">
-  <img src="https://img.shields.io/badge/LLM%20EVALUATION-00A6A6?style=for-the-badge" alt="LLM evaluation">
-  <img src="https://img.shields.io/badge/AI%20OBSERVABILITY-00A6A6?style=for-the-badge" alt="AI observability">
-  <img src="https://img.shields.io/badge/MODEL%20SERVING-00A6A6?style=for-the-badge" alt="Model serving">
-  <img src="https://img.shields.io/badge/WORKFLOW%20ORCHESTRATION-00A6A6?style=for-the-badge" alt="Workflow orchestration">
-  <img src="https://img.shields.io/badge/CLOUD--NATIVE%20SYSTEMS-00A6A6?style=for-the-badge" alt="Cloud-native systems">
+  <img src="https://img.shields.io/badge/ADVANCED%20REACT-0A8FBA?style=for-the-badge" alt="Advanced React">
+  <img src="https://img.shields.io/badge/NEXT.JS%20ARCHITECTURE-0A8FBA?style=for-the-badge" alt="Next.js architecture">
+  <img src="https://img.shields.io/badge/STATE%20%26%20DATA%20MANAGEMENT-0A8FBA?style=for-the-badge" alt="State and data management">
+  <img src="https://img.shields.io/badge/WEB%20PERFORMANCE-0A8FBA?style=for-the-badge" alt="Web performance">
+  <img src="https://img.shields.io/badge/ACCESSIBILITY%20%26%20UX-0A8FBA?style=for-the-badge" alt="Accessibility and UX">
+  <img src="https://img.shields.io/badge/FRONTEND%20TESTING-0A8FBA?style=for-the-badge" alt="Frontend testing">
 </p>
 
-<p align="center"><i>Exploring how to build, evaluate, deploy, and operate reliable AI-powered systems at scale.</i></p>
+<p align="center"><b>Backend & Systems Engineering</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/DISTRIBUTED%20SYSTEMS-00A6A6?style=for-the-badge" alt="Distributed systems">
+  <img src="https://img.shields.io/badge/MICROSERVICES-00A6A6?style=for-the-badge" alt="Microservices">
+  <img src="https://img.shields.io/badge/EVENT--DRIVEN%20ARCHITECTURE-00A6A6?style=for-the-badge" alt="Event-driven architecture">
+  <img src="https://img.shields.io/badge/API%20DESIGN-00A6A6?style=for-the-badge" alt="API design">
+  <img src="https://img.shields.io/badge/DATABASE%20SCALING-00A6A6?style=for-the-badge" alt="Database scaling">
+  <img src="https://img.shields.io/badge/CACHING%20%26%20MESSAGING-00A6A6?style=for-the-badge" alt="Caching and messaging">
+</p>
+
+<p align="center"><b>MLOps, Cloud & Reliability</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/MLOPS-20232A?style=for-the-badge" alt="MLOps">
+  <img src="https://img.shields.io/badge/AI%20OBSERVABILITY-20232A?style=for-the-badge" alt="AI observability">
+  <img src="https://img.shields.io/badge/WORKFLOW%20ORCHESTRATION-20232A?style=for-the-badge" alt="Workflow orchestration">
+  <img src="https://img.shields.io/badge/CLOUD--NATIVE%20SYSTEMS-20232A?style=for-the-badge" alt="Cloud-native systems">
+  <img src="https://img.shields.io/badge/CI%2FCD%20%26%20AUTOMATION-20232A?style=for-the-badge" alt="CI/CD and automation">
+</p>
+
+<p align="center"><i>Exploring the full engineering lifecycle — from polished user experiences and scalable backend services to intelligent, observable, production-ready AI systems.</i></p>
 
 ---
 
