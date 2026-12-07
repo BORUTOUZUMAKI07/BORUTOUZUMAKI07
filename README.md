@@ -1,197 +1,140 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/BORUTOUZUMAKI07/BORUTOUZUMAKI07/main/assets/sriram_dynamic_hero_v3_slow_11frames.gif?v=11" width="100%" alt="Sriram — AI and full-stack engineering">
-</p>
+<div align="center">
 
-<h1 align="center">Sriram Achalla</h1>
+# Sriram Achalla
 
-<h3 align="center">AI / LLM Engineer · Full-Stack Developer · Systems Builder</h3>
+**AI Engineer · Full-Stack Developer · Systems Builder**
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=850&lines=Engineering+AI+that+works+beyond+the+demo;Agentic+AI+%7C+MCP+%7C+A2A+%7C+RAG;Full-Stack+Products+%7C+Distributed+Systems;From+architecture+to+deployment" alt="Animated engineering tagline">
-</p>
+Building thoughtful software across **AI, backend systems, and modern web applications** — from architecture and implementation to deployment.
 
-<p align="center">
-  <a href="https://github.com/BORUTOUZUMAKI07"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-  <a href="https://linkedin.com/in/sriram-achalla-a70930312"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/github/followers/BORUTOUZUMAKI07?style=for-the-badge&label=Followers&color=6C63FF" alt="GitHub followers">
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-BORUTOUZUMAKI07-181717?style=flat-square&logo=github)](https://github.com/BORUTOUZUMAKI07)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/sriram-achalla-a70930312)
+[![Profile views](https://komarev.com/ghpvc/?username=BORUTOUZUMAKI07&style=flat-square&color=64748b&label=Profile+views)](https://github.com/BORUTOUZUMAKI07)
 
-<p align="center">
-  <b>AI Engineering</b> &nbsp;•&nbsp; <b>Agentic Systems</b> &nbsp;•&nbsp; <b>Full-Stack Development</b> &nbsp;•&nbsp; <b>Production Infrastructure</b>
-</p>
+</div>
 
 ---
 
 ## About
 
-I'm **Sriram**, a BTech engineering student and full-stack developer interested in building reliable, production-oriented software at the intersection of **AI, backend engineering, and modern web development**.
+I'm a BTech engineering student focused on building reliable, useful software at the intersection of **AI engineering and full-stack development**.
 
-I enjoy taking systems end to end: shaping the architecture, building the application and APIs, integrating models and data, adding observability, and preparing everything for deployment.
+I enjoy working across the engineering lifecycle: understanding a problem, designing the system, building the product, integrating data and models, testing critical paths, and deploying services that are observable and maintainable.
 
-- **AI engineering** — LLM applications, RAG, agent orchestration, tool calling, MCP and A2A
-- **Product engineering** — React, Next.js, TypeScript and Python services
-- **Backend & data** — FastAPI, PostgreSQL, Redis, MongoDB and event-driven systems
-- **ML engineering** — PyTorch, computer vision, model evaluation and drift monitoring
-- **Production systems** — Docker, CI/CD, workflow orchestration and observability
+My current areas of focus:
 
----
+- **AI engineering:** LLM applications, retrieval-augmented generation, agent workflows, tool use, MCP and A2A
+- **Frontend:** React, Next.js, TypeScript, responsive interfaces and user experience
+- **Backend:** Python, FastAPI, API design, databases, caching and asynchronous processing
+- **Machine learning:** model development, computer vision, evaluation and monitoring
+- **Engineering practices:** Docker, CI/CD, testing, observability and workflow orchestration
 
-## Selected Work
+## Featured Projects
 
-<p align="center">
-  <i>Three end-to-end projects spanning SaaS infrastructure, agentic AI, and applied computer vision.</i>
-</p>
+A selection of projects demonstrating product development, AI integration and systems engineering.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <p align="center"><img src="https://img.shields.io/badge/01-SAAS%20%26%20DISTRIBUTED%20SYSTEMS-6C63FF?style=for-the-badge" alt="SaaS and distributed systems"></p>
-      <h3 align="center">🔗 LinkForge</h3>
-      <p align="center"><b>Enterprise URL Shortening Platform</b></p>
-      <p>Multi-tenant workspaces, link analytics, QR codes, webhooks, API keys, team collaboration and event-driven processing.</p>
-      <p><b>Built with</b><br>Next.js · React · TypeScript · FastAPI · PostgreSQL · MongoDB · Redis · Kafka · OpenTelemetry · Docker</p>
-      <p align="center">
-        <a href="https://url-shortner-peay.vercel.app"><img src="https://img.shields.io/badge/OPEN%20LIVE%20DEMO-00BFA6?style=for-the-badge&logo=vercel&logoColor=white" alt="LinkForge live demo"></a>
-        <br><br>
-        <a href="https://github.com/BORUTOUZUMAKI07/url-shortner"><img src="https://img.shields.io/badge/VIEW%20SOURCE-20232A?style=for-the-badge&logo=github" alt="LinkForge source"></a>
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <p align="center"><img src="https://img.shields.io/badge/02-AGENTIC%20AI%20%26%20RAG-6C63FF?style=for-the-badge" alt="Agentic AI and RAG"></p>
-      <h3 align="center">🧠 Nexus AI Assistant</h3>
-      <p align="center"><b>Full-Stack AI Copilot</b></p>
-      <p>LangGraph orchestration, hybrid RAG, human-approved tool execution, planning, memory, MCP integration, file artifacts and operational observability.</p>
-      <p><b>Built with</b><br>FastAPI · LangGraph · Next.js · PostgreSQL/pgvector · Qdrant · Redis · Celery · MCP · Docker</p>
-      <p align="center">
-        <a href="https://nexus-ai-assistant-azure.vercel.app"><img src="https://img.shields.io/badge/OPEN%20LIVE%20DEMO-00BFA6?style=for-the-badge&logo=vercel&logoColor=white" alt="Nexus live demo"></a>
-        <br><br>
-        <a href="https://github.com/BORUTOUZUMAKI07/nexus-ai-assistant"><img src="https://img.shields.io/badge/VIEW%20SOURCE-20232A?style=for-the-badge&logo=github" alt="Nexus source"></a>
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <p align="center"><img src="https://img.shields.io/badge/03-APPLIED%20AI%20%26%20ML-6C63FF?style=for-the-badge" alt="Applied AI and ML"></p>
-      <h3 align="center">🏛️ CivicPulse</h3>
-      <p align="center"><b>AI-Powered Civic Issue Monitoring</b></p>
-      <p>Computer vision for civic issue classification, agentic triage and routing, drift monitoring, SLA tracking and an operations dashboard for Vadodara.</p>
-      <p><b>Built with</b><br>FastAPI · Next.js · PyTorch · MobileNetV2 · LangGraph · PostgreSQL · MongoDB · Redis · Prefect · DVC</p>
-      <p align="center">
-        <a href="https://civicpulse-civic-ai8.vercel.app"><img src="https://img.shields.io/badge/OPEN%20LIVE%20DEMO-00BFA6?style=for-the-badge&logo=vercel&logoColor=white" alt="CivicPulse live demo"></a>
-        <br><br>
-        <a href="https://github.com/BORUTOUZUMAKI07/ai-civic-issue-monitoring"><img src="https://img.shields.io/badge/VIEW%20SOURCE-20232A?style=for-the-badge&logo=github" alt="CivicPulse source"></a>
-      </p>
-    </td>
-  </tr>
-</table>
+### 01 · LinkForge
+**Multi-tenant URL shortening and analytics platform**
+
+A SaaS-style platform with team workspaces, link analytics, QR codes, webhooks, API keys and event-driven processing.
+
+**Technologies:** Next.js · React · TypeScript · FastAPI · PostgreSQL · MongoDB · Redis · Kafka · OpenTelemetry · Docker
+
+[Live demo ↗](https://url-shortner-peay.vercel.app) · [Source code ↗](https://github.com/BORUTOUZUMAKI07/url-shortner)
 
 ---
 
-## Technology
+### 02 · Nexus AI Assistant
+**Full-stack AI copilot with agentic workflows**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Frontend-React%20%7C%20Next.js%20%7C%20TypeScript-20232A?style=flat-square" alt="Frontend">
-  <img src="https://img.shields.io/badge/Backend-FastAPI%20%7C%20Python%20%7C%20Node.js-20232A?style=flat-square" alt="Backend">
-  <img src="https://img.shields.io/badge/AI-LangChain%20%7C%20LangGraph%20%7C%20MCP-20232A?style=flat-square" alt="AI">
-  <img src="https://img.shields.io/badge/Data-PostgreSQL%20%7C%20Redis%20%7C%20MongoDB-20232A?style=flat-square" alt="Data">
-  <img src="https://img.shields.io/badge/ML-PyTorch%20%7C%20scikit--learn%20%7C%20OpenCV-20232A?style=flat-square" alt="Machine learning">
-  <img src="https://img.shields.io/badge/Infra-Docker%20%7C%20GitHub%20Actions%20%7C%20OpenTelemetry-20232A?style=flat-square" alt="Infrastructure">
-</p>
+An AI assistant built around LangGraph orchestration, hybrid RAG, memory, planning, human-approved tool execution, MCP integration and file artifacts.
 
-| Domain | Tools & technologies |
+**Technologies:** FastAPI · LangGraph · Next.js · PostgreSQL/pgvector · Qdrant · Redis · Celery · MCP · Docker
+
+[Live demo ↗](https://nexus-ai-assistant-azure.vercel.app) · [Source code ↗](https://github.com/BORUTOUZUMAKI07/nexus-ai-assistant)
+
+---
+
+### 03 · CivicPulse
+**AI-powered civic issue monitoring**
+
+A civic operations platform combining computer vision-based issue classification with agentic triage, routing, drift monitoring, SLA tracking and an operations dashboard for Vadodara.
+
+**Technologies:** FastAPI · Next.js · PyTorch · MobileNetV2 · LangGraph · PostgreSQL · MongoDB · Redis · Prefect · DVC
+
+[Live demo ↗](https://civicpulse-civic-ai8.vercel.app) · [Source code ↗](https://github.com/BORUTOUZUMAKI07/ai-civic-issue-monitoring)
+
+---
+
+## Technical Skills
+
+| Area | Technologies |
 |---|---|
-| **Frontend** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS |
-| **Backend** | Python, FastAPI, Django, Flask, Node.js, Express, Java, Spring |
-| **AI & agents** | LangChain, LangGraph, Hugging Face, MCP, A2A, FastMCP |
-| **ML & data science** | PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas |
-| **Databases & search** | PostgreSQL, pgvector, MongoDB, Redis, MySQL, SQLite, Qdrant |
-| **Messaging & orchestration** | Kafka, RabbitMQ, Celery, Prefect, Apache Airflow |
-| **MLOps & observability** | MLflow, DVC, OpenTelemetry, New Relic, Grafana, Evidently |
-| **Cloud & delivery** | Docker, GitHub Actions, AWS, Vercel, Render, Nginx |
-| **Testing & developer tools** | Pytest, Vitest, Playwright, Postman, Git, GitHub, uv, Pixi |
-
----
-
-## Engineering Approach
-
-<p align="center">
-  <img src="https://img.shields.io/badge/01-UNDERSTAND%20THE%20PROBLEM-20232A?style=for-the-badge" alt="Understand the problem">
-  &nbsp;→&nbsp;
-  <img src="https://img.shields.io/badge/02-DESIGN%20THE%20SYSTEM-20232A?style=for-the-badge" alt="Design the system">
-  &nbsp;→&nbsp;
-  <img src="https://img.shields.io/badge/03-BUILD%20%26%20INTEGRATE-20232A?style=for-the-badge" alt="Build and integrate">
-  &nbsp;→&nbsp;
-  <img src="https://img.shields.io/badge/04-TEST%20%26%20OBSERVE-20232A?style=for-the-badge" alt="Test and observe">
-  &nbsp;→&nbsp;
-  <img src="https://img.shields.io/badge/05-DEPLOY%20%26%20IMPROVE-20232A?style=for-the-badge" alt="Deploy and improve">
-</p>
-
-| Focus | What that means in practice |
-|---|---|
-| **Agentic systems** | Stateful workflows, tool integration, multi-agent coordination and human approval |
-| **Knowledge systems** | Embeddings, hybrid retrieval, reranking and grounded generation |
-| **Reliable services** | API design, authentication, queues, caching and data consistency |
-| **ML in production** | Inference pipelines, evaluation, drift detection and retraining workflows |
-| **Operational excellence** | Automated tests, CI/CD, traces, metrics, structured logs and deployment |
-
----
+| **Languages** | Python, Java, JavaScript, TypeScript, SQL |
+| **Frontend** | React, Next.js, Vite, HTML, CSS, Tailwind CSS |
+| **Backend** | FastAPI, Django, Flask, Node.js, Express, Spring |
+| **AI & LLMs** | LangChain, LangGraph, Hugging Face, RAG, MCP, A2A |
+| **ML & Data Science** | PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas |
+| **Databases & Search** | PostgreSQL, pgvector, MongoDB, Redis, MySQL, SQLite, Qdrant |
+| **Messaging & Workflows** | Kafka, RabbitMQ, Celery, Prefect, Apache Airflow |
+| **MLOps & Observability** | MLflow, DVC, OpenTelemetry, Grafana, Evidently |
+| **Cloud & Delivery** | Docker, GitHub Actions, AWS, Vercel, Render, Nginx |
+| **Testing & Tools** | Pytest, Vitest, Playwright, Postman, Git, GitHub |
 
 ## What I'm Exploring
 
-<p align="center"><b>AI & Intelligent Systems</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/AGENTIC%20AI-6C63FF?style=for-the-badge" alt="Agentic AI">
-  <img src="https://img.shields.io/badge/ADVANCED%20RAG-6C63FF?style=for-the-badge" alt="Advanced RAG">
-  <img src="https://img.shields.io/badge/MCP%20%2F%20A2A-6C63FF?style=for-the-badge" alt="MCP and A2A">
-  <img src="https://img.shields.io/badge/LLM%20FINE--TUNING-6C63FF?style=for-the-badge" alt="LLM fine-tuning">
-  <img src="https://img.shields.io/badge/LLM%20EVALUATION-6C63FF?style=for-the-badge" alt="LLM evaluation">
-  <img src="https://img.shields.io/badge/MODEL%20SERVING-6C63FF?style=for-the-badge" alt="Model serving">
-</p>
+**AI & Intelligent Systems**
 
-<p align="center"><b>Frontend Engineering</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/ADVANCED%20REACT-0A8FBA?style=for-the-badge" alt="Advanced React">
-  <img src="https://img.shields.io/badge/NEXT.JS%20ARCHITECTURE-0A8FBA?style=for-the-badge" alt="Next.js architecture">
-  <img src="https://img.shields.io/badge/STATE%20%26%20DATA%20MANAGEMENT-0A8FBA?style=for-the-badge" alt="State and data management">
-  <img src="https://img.shields.io/badge/WEB%20PERFORMANCE-0A8FBA?style=for-the-badge" alt="Web performance">
-  <img src="https://img.shields.io/badge/ACCESSIBILITY%20%26%20UX-0A8FBA?style=for-the-badge" alt="Accessibility and UX">
-  <img src="https://img.shields.io/badge/FRONTEND%20TESTING-0A8FBA?style=for-the-badge" alt="Frontend testing">
-</p>
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-635BFF?style=flat-square)
+![Advanced RAG](https://img.shields.io/badge/Advanced_RAG-635BFF?style=flat-square)
+![MCP & A2A](https://img.shields.io/badge/MCP_%26_A2A-635BFF?style=flat-square)
+![LLM Fine-tuning](https://img.shields.io/badge/LLM_Fine--tuning-635BFF?style=flat-square)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-635BFF?style=flat-square)
+![Model Serving](https://img.shields.io/badge/Model_Serving-635BFF?style=flat-square)
 
-<p align="center"><b>Backend & Systems Engineering</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/DISTRIBUTED%20SYSTEMS-00A6A6?style=for-the-badge" alt="Distributed systems">
-  <img src="https://img.shields.io/badge/MICROSERVICES-00A6A6?style=for-the-badge" alt="Microservices">
-  <img src="https://img.shields.io/badge/EVENT--DRIVEN%20ARCHITECTURE-00A6A6?style=for-the-badge" alt="Event-driven architecture">
-  <img src="https://img.shields.io/badge/API%20DESIGN-00A6A6?style=for-the-badge" alt="API design">
-  <img src="https://img.shields.io/badge/DATABASE%20SCALING-00A6A6?style=for-the-badge" alt="Database scaling">
-  <img src="https://img.shields.io/badge/CACHING%20%26%20MESSAGING-00A6A6?style=for-the-badge" alt="Caching and messaging">
-</p>
+**Frontend Engineering**
 
-<p align="center"><b>MLOps, Cloud & Reliability</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/MLOPS-20232A?style=for-the-badge" alt="MLOps">
-  <img src="https://img.shields.io/badge/AI%20OBSERVABILITY-20232A?style=for-the-badge" alt="AI observability">
-  <img src="https://img.shields.io/badge/WORKFLOW%20ORCHESTRATION-20232A?style=for-the-badge" alt="Workflow orchestration">
-  <img src="https://img.shields.io/badge/CLOUD--NATIVE%20SYSTEMS-20232A?style=for-the-badge" alt="Cloud-native systems">
-  <img src="https://img.shields.io/badge/CI%2FCD%20%26%20AUTOMATION-20232A?style=for-the-badge" alt="CI/CD and automation">
-</p>
+![Advanced React](https://img.shields.io/badge/Advanced_React-087EA4?style=flat-square)
+![Next.js Architecture](https://img.shields.io/badge/Next.js_Architecture-087EA4?style=flat-square)
+![State Management](https://img.shields.io/badge/State_%26_Data_Management-087EA4?style=flat-square)
+![Web Performance](https://img.shields.io/badge/Web_Performance-087EA4?style=flat-square)
+![Accessibility](https://img.shields.io/badge/Accessibility_%26_UX-087EA4?style=flat-square)
+![Frontend Testing](https://img.shields.io/badge/Frontend_Testing-087EA4?style=flat-square)
 
-<p align="center"><i>Exploring the full engineering lifecycle — from polished user experiences and scalable backend services to intelligent, observable, production-ready AI systems.</i></p>
+**Backend & Systems Engineering**
+
+![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-0F8B8D?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-0F8B8D?style=flat-square)
+![Event Driven](https://img.shields.io/badge/Event--Driven_Architecture-0F8B8D?style=flat-square)
+![API Design](https://img.shields.io/badge/API_Design-0F8B8D?style=flat-square)
+![Database Scaling](https://img.shields.io/badge/Database_Scaling-0F8B8D?style=flat-square)
+![Caching and Messaging](https://img.shields.io/badge/Caching_%26_Messaging-0F8B8D?style=flat-square)
+
+**MLOps, Cloud & Reliability**
+
+![MLOps](https://img.shields.io/badge/MLOps-475569?style=flat-square)
+![AI Observability](https://img.shields.io/badge/AI_Observability-475569?style=flat-square)
+![Workflow Orchestration](https://img.shields.io/badge/Workflow_Orchestration-475569?style=flat-square)
+![Cloud Native](https://img.shields.io/badge/Cloud--Native_Systems-475569?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD_%26_Automation-475569?style=flat-square)
+
+## Engineering Principles
+
+| Principle | How I apply it |
+|---|---|
+| **Understand before building** | Define the problem, users, constraints and success criteria |
+| **Design for maintainability** | Keep boundaries clear and choose architecture that fits the problem |
+| **Build end to end** | Connect interfaces, APIs, data, models and infrastructure |
+| **Test and observe** | Validate critical behavior and make failures diagnosable |
+| **Improve continuously** | Learn from feedback, measure outcomes and refine the system |
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C7B7&height=120&section=footer" width="100%" alt="Footer divider">
-</p>
+<div align="center">
 
-<h2 align="center">BUILD · EVOLVE · SHIP</h2>
-<p align="center"><i>Turning ideas into systems that work beyond the demo.</i></p>
+**BUILD · LEARN · SHIP**
 
-<p align="center">
-  <a href="https://github.com/BORUTOUZUMAKI07">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/sriram-achalla-a70930312">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://url-shortner-peay.vercel.app">LinkForge</a>
-</p>
+*Interested in building useful products and reliable intelligent systems.*
 
-<p align="center"><b>Thanks for stopping by. Let's build something meaningful.</b></p>
+[GitHub](https://github.com/BORUTOUZUMAKI07) · [LinkedIn](https://linkedin.com/in/sriram-achalla-a70930312)
+
+</div>
