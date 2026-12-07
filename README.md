@@ -144,6 +144,17 @@ I enjoy taking systems end to end: shaping the architecture, building the applic
   <img src="https://img.shields.io/badge/MLOPS-6C63FF?style=for-the-badge" alt="MLOps">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/LLM%20FINE--TUNING-00A6A6?style=for-the-badge" alt="LLM fine-tuning">
+  <img src="https://img.shields.io/badge/LLM%20EVALUATION-00A6A6?style=for-the-badge" alt="LLM evaluation">
+  <img src="https://img.shields.io/badge/AI%20OBSERVABILITY-00A6A6?style=for-the-badge" alt="AI observability">
+  <img src="https://img.shields.io/badge/MODEL%20SERVING-00A6A6?style=for-the-badge" alt="Model serving">
+  <img src="https://img.shields.io/badge/WORKFLOW%20ORCHESTRATION-00A6A6?style=for-the-badge" alt="Workflow orchestration">
+  <img src="https://img.shields.io/badge/CLOUD--NATIVE%20SYSTEMS-00A6A6?style=for-the-badge" alt="Cloud-native systems">
+</p>
+
+<p align="center"><i>Exploring how to build, evaluate, deploy, and operate reliable AI-powered systems at scale.</i></p>
+
 ---
 
 <p align="center">
